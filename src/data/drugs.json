@@ -1,0 +1,301 @@
+[
+  {
+    "id": "warfarin",
+    "name": "Warfarin",
+    "genericName": "Warfarin Sodium",
+    "category": "Anticoagulant",
+    "sideEffects": ["Bleeding or bruising easily", "Nausea or vomiting", "Abdominal pain", "Hair loss", "Purple toes syndrome"],
+    "interactsWith": [
+      { "drugId": "aspirin", "severity": "warning", "description": "Significantly increases bleeding risk. Avoid concurrent use unless specifically prescribed by a doctor." },
+      { "drugId": "ibuprofen", "severity": "warning", "description": "NSAIDs greatly increase bleeding risk. Use alternative pain relievers like acetaminophen." },
+      { "drugId": "metronidazole", "severity": "warning", "description": "Metronidazole potentiates warfarin's anticoagulant effect, leading to increased bleeding risk." },
+      { "drugId": "fluconazole", "severity": "warning", "description": "Fluconazole can significantly increase warfarin levels and risk of bleeding." },
+      { "drugId": "amoxicillin", "severity": "caution", "description": "Antibiotics may alter gut flora and increase warfarin's effect. Monitor INR closely." },
+      { "drugId": "simvastatin", "severity": "caution", "description": "May slightly increase warfarin effect. Monitor INR when starting or stopping." }
+    ]
+  },
+  {
+    "id": "metformin",
+    "name": "Metformin",
+    "genericName": "Metformin HCl",
+    "category": "Antidiabetic",
+    "sideEffects": ["Nausea or vomiting", "Diarrhea", "Stomach upset", "Metallic taste in mouth", "Vitamin B12 deficiency with long-term use"],
+    "interactsWith": [
+      { "drugId": "furosemide", "severity": "caution", "description": "Furosemide may increase metformin levels. Monitor blood glucose and renal function." },
+      { "drugId": "prednisone", "severity": "caution", "description": "Corticosteroids can raise blood sugar, reducing metformin's effectiveness. May need dose adjustment." },
+      { "drugId": "hydrochlorothiazide", "severity": "caution", "description": "Thiazide diuretics may increase blood sugar, potentially reducing metformin effectiveness." }
+    ]
+  },
+  {
+    "id": "lisinopril",
+    "name": "Lisinopril",
+    "genericName": "Lisinopril",
+    "category": "ACE Inhibitor",
+    "sideEffects": ["Dry, persistent cough", "Dizziness or lightheadedness", "Headache", "High potassium levels", "Fatigue"],
+    "interactsWith": [
+      { "drugId": "ibuprofen", "severity": "caution", "description": "NSAIDs may reduce the blood pressure-lowering effect of lisinopril and increase kidney risk." },
+      { "drugId": "furosemide", "severity": "caution", "description": "Additive blood pressure lowering effect. May cause dizziness. Monitor blood pressure." },
+      { "drugId": "metformin", "severity": "safe", "description": "Generally safe to use together. No significant interaction reported." },
+      { "drugId": "potassium_supplement", "severity": "warning", "description": "ACE inhibitors increase potassium levels. Taking potassium supplements can lead to dangerously high potassium." }
+    ]
+  },
+  {
+    "id": "atorvastatin",
+    "name": "Atorvastatin",
+    "genericName": "Atorvastatin Calcium",
+    "category": "Statin",
+    "sideEffects": ["Muscle pain or soreness", "Joint pain", "Diarrhea", "Increased liver enzymes", "Headache"],
+    "interactsWith": [
+      { "drugId": "fluconazole", "severity": "warning", "description": "Significantly increases atorvastatin levels, raising risk of muscle toxicity (rhabdomyolysis)." },
+      { "drugId": "amlodipine", "severity": "safe", "description": "Generally safe. Common combination for heart health. No significant interaction." },
+      { "drugId": "warfarin", "severity": "caution", "description": "May slightly increase warfarin effect. Monitor INR when starting atorvastatin." }
+    ]
+  },
+  {
+    "id": "amlodipine",
+    "name": "Amlodipine",
+    "genericName": "Amlodipine Besylate",
+    "category": "Calcium Channel Blocker",
+    "sideEffects": ["Swelling in ankles or feet", "Dizziness", "Fatigue", "Flushing", "Heart palpitations"],
+    "interactsWith": [
+      { "drugId": "metoprolol", "severity": "caution", "description": "May cause excessive slowing of heart rate. Monitor heart rate and blood pressure." },
+      { "drugId": "lisinopril", "severity": "safe", "description": "Commonly prescribed together. Additive blood pressure lowering is generally desired." },
+      { "drugId": "simvastatin", "severity": "caution", "description": "Amlodipine may increase simvastatin levels. Limit simvastatin to 20mg daily." }
+    ]
+  },
+  {
+    "id": "omeprazole",
+    "name": "Omeprazole",
+    "genericName": "Omeprazole",
+    "category": "Proton Pump Inhibitor",
+    "sideEffects": ["Headache", "Nausea", "Diarrhea", "Stomach pain", "Vitamin B12 deficiency with long-term use"],
+    "interactsWith": [
+      { "drugId": "clopidogrel", "severity": "caution", "description": "Omeprazole may reduce the effectiveness of clopidogrel. Consider using pantoprazole instead." },
+      { "drugId": "levothyroxine", "severity": "caution", "description": "Omeprazole can reduce levothyroxine absorption. Take levothyroxine at least 4 hours apart." },
+      { "drugId": "warfarin", "severity": "caution", "description": "May slightly increase warfarin effect. Monitor INR when starting omeprazole." }
+    ]
+  },
+  {
+    "id": "levothyroxine",
+    "name": "Levothyroxine",
+    "genericName": "Levothyroxine Sodium",
+    "category": "Thyroid Hormone",
+    "sideEffects": ["Weight loss", "Heat sensitivity", "Sweating", "Heart palpitations", "Tremor or nervousness"],
+    "interactsWith": [
+      { "drugId": "omeprazole", "severity": "caution", "description": "PPIs can reduce levothyroxine absorption. Take levothyroxine on an empty stomach, 30-60 min before meals." },
+      { "drugId": "metformin", "severity": "safe", "description": "No significant interaction. Both can be taken together safely." }
+    ]
+  },
+  {
+    "id": "metoprolol",
+    "name": "Metoprolol",
+    "genericName": "Metoprolol Tartrate / Succinate",
+    "category": "Beta Blocker",
+    "sideEffects": ["Fatigue or tiredness", "Dizziness", "Slow heart rate", "Cold hands or feet", "Weight gain"],
+    "interactsWith": [
+      { "drugId": "amlodipine", "severity": "caution", "description": "Additive effect on heart rate slowing. Monitor heart rate, especially in elderly patients." },
+      { "drugId": "furosemide", "severity": "caution", "description": "May cause excessive blood pressure drop. Monitor blood pressure when starting." },
+      { "drugId": "ibuprofen", "severity": "caution", "description": "NSAIDs may reduce the blood pressure-lowering effect of beta blockers." }
+    ]
+  },
+  {
+    "id": "losartan",
+    "name": "Losartan",
+    "genericName": "Losartan Potassium",
+    "category": "ARB (Angiotensin Receptor Blocker)",
+    "sideEffects": ["Dizziness", "Headache", "Fatigue", "High potassium levels", "Back pain"],
+    "interactsWith": [
+      { "drugId": "ibuprofen", "severity": "caution", "description": "NSAIDs may reduce losartan's blood pressure-lowering effect and increase kidney risk." },
+      { "drugId": "furosemide", "severity": "caution", "description": "Additive blood pressure lowering. May cause orthostatic hypotension." }
+    ]
+  },
+  {
+    "id": "albuterol",
+    "name": "Albuterol",
+    "genericName": "Albuterol Sulfate",
+    "category": "Beta Agonist (Bronchodilator)",
+    "sideEffects": ["Shaking or trembling", "Nervousness", "Headache", "Fast heartbeat", "Throat irritation"],
+    "interactsWith": [
+      { "drugId": "metoprolol", "severity": "caution", "description": "Beta blockers may reduce the effectiveness of albuterol. May need higher doses of albuterol." }
+    ]
+  },
+  {
+    "id": "ibuprofen",
+    "name": "Ibuprofen",
+    "genericName": "Ibuprofen",
+    "category": "NSAID",
+    "sideEffects": ["Stomach pain or heartburn", "Nausea", "Dizziness", "Fluid retention", "Increased blood pressure"],
+    "interactsWith": [
+      { "drugId": "warfarin", "severity": "warning", "description": "Significantly increases bleeding risk. Avoid concurrent use. Use acetaminophen for pain instead." },
+      { "drugId": "aspirin", "severity": "caution", "description": "Ibuprofen may reduce aspirin's cardioprotective effect. Take aspirin at least 30 min before ibuprofen." },
+      { "drugId": "lisinopril", "severity": "caution", "description": "NSAIDs may reduce blood pressure control and increase kidney risk." },
+      { "drugId": "metoprolol", "severity": "caution", "description": "NSAIDs may reduce the antihypertensive effect of beta blockers." },
+      { "drugId": "furosemide", "severity": "caution", "description": "NSAIDs reduce diuretic effectiveness and may worsen kidney function." },
+      { "drugId": "prednisone", "severity": "caution", "description": "Combined use of NSAIDs and corticosteroids increases risk of stomach ulcers and bleeding." }
+    ]
+  },
+  {
+    "id": "acetaminophen",
+    "name": "Acetaminophen",
+    "genericName": "Acetaminophen (Paracetamol)",
+    "category": "Analgesic (Pain Reliever)",
+    "sideEffects": ["Rare at recommended doses", "Liver damage with high doses or long-term use", "Nausea (rare)", "Skin rash (rare)"],
+    "interactsWith": [
+      { "drugId": "warfarin", "severity": "caution", "description": "Regular use of high-dose acetaminophen may increase warfarin effect. Monitor INR." }
+    ]
+  },
+  {
+    "id": "aspirin",
+    "name": "Aspirin",
+    "genericName": "Acetylsalicylic Acid",
+    "category": "Antiplatelet / NSAID",
+    "sideEffects": ["Stomach upset or heartburn", "Nausea", "Increased bleeding risk", "Ringing in ears (with high doses)", "Easy bruising"],
+    "interactsWith": [
+      { "drugId": "warfarin", "severity": "warning", "description": "Greatly increases bleeding risk. Avoid combination unless specifically prescribed by a doctor." },
+      { "drugId": "ibuprofen", "severity": "caution", "description": "Ibuprofen may interfere with aspirin's antiplatelet effect. Take aspirin 30 min before ibuprofen." },
+      { "drugId": "metformin", "severity": "safe", "description": "Generally safe to take together. No significant interaction." }
+    ]
+  },
+  {
+    "id": "simvastatin",
+    "name": "Simvastatin",
+    "genericName": "Simvastatin",
+    "category": "Statin",
+    "sideEffects": ["Muscle pain or soreness", "Joint pain", "Headache", "Constipation", "Stomach pain"],
+    "interactsWith": [
+      { "drugId": "amlodipine", "severity": "caution", "description": "Amlodipine increases simvastatin levels. Do not exceed 20mg simvastatin daily when used with amlodipine." },
+      { "drugId": "fluconazole", "severity": "warning", "description": "Fluconazole greatly increases simvastatin levels and risk of muscle toxicity. Avoid combination." },
+      { "drugId": "warfarin", "severity": "caution", "description": "May slightly increase warfarin effect. Monitor INR when starting simvastatin." }
+    ]
+  },
+  {
+    "id": "prednisone",
+    "name": "Prednisone",
+    "genericName": "Prednisone",
+    "category": "Corticosteroid",
+    "sideEffects": ["Weight gain", "Mood changes or irritability", "Insomnia", "Increased blood sugar", "Fluid retention and swelling"],
+    "interactsWith": [
+      { "drugId": "metformin", "severity": "caution", "description": "Corticosteroids raise blood sugar, potentially requiring adjustment of diabetes medications." },
+      { "drugId": "ibuprofen", "severity": "caution", "description": "Increased risk of gastrointestinal ulcers and bleeding when combined with NSAIDs." },
+      { "drugId": "furosemide", "severity": "caution", "description": "May increase potassium loss. Monitor potassium levels with concurrent use." },
+      { "drugId": "warfarin", "severity": "caution", "description": "Corticosteroids may alter warfarin effect. Monitor INR." }
+    ]
+  },
+  {
+    "id": "furosemide",
+    "name": "Furosemide",
+    "genericName": "Furosemide",
+    "category": "Loop Diuretic",
+    "sideEffects": ["Frequent urination", "Dehydration", "Low potassium levels", "Dizziness", "Muscle cramps"],
+    "interactsWith": [
+      { "drugId": "lisinopril", "severity": "caution", "description": "May cause excessive blood pressure drop, especially when first starting. Monitor BP." },
+      { "drugId": "metformin", "severity": "caution", "description": "Furosemide may increase metformin levels. Monitor renal function." },
+      { "drugId": "metoprolol", "severity": "caution", "description": "Additive blood pressure lowering effect. May cause dizziness." },
+      { "drugId": "prednisone", "severity": "caution", "description": "May increase potassium loss. Monitor potassium levels." },
+      { "drugId": "digoxin", "severity": "warning", "description": "Furosemide-induced potassium loss increases the risk of digoxin toxicity." }
+    ]
+  },
+  {
+    "id": "hydrochlorothiazide",
+    "name": "Hydrochlorothiazide",
+    "genericName": "Hydrochlorothiazide",
+    "category": "Thiazide Diuretic",
+    "sideEffects": ["Frequent urination", "Low potassium levels", "Dizziness", "Sun sensitivity", "Increased blood sugar"],
+    "interactsWith": [
+      { "drugId": "metformin", "severity": "caution", "description": "May increase blood sugar, potentially reducing metformin effectiveness." },
+      { "drugId": "lisinopril", "severity": "safe", "description": "Commonly prescribed together. Additive blood pressure lowering effect." },
+      { "drugId": "prednisone", "severity": "caution", "description": "May increase potassium loss. Monitor potassium levels." }
+    ]
+  },
+  {
+    "id": "gabapentin",
+    "name": "Gabapentin",
+    "genericName": "Gabapentin",
+    "category": "Anticonvulsant / Nerve Pain",
+    "sideEffects": ["Drowsiness or sedation", "Dizziness", "Fatigue", "Coordination problems", "Weight gain"],
+    "interactsWith": [
+      { "drugId": "metformin", "severity": "safe", "description": "No significant interaction. Both can be taken together." },
+      { "drugId": "losartan", "severity": "safe", "description": "No significant interaction reported." }
+    ]
+  },
+  {
+    "id": "sertraline",
+    "name": "Sertraline",
+    "genericName": "Sertraline HCl",
+    "category": "SSRI Antidepressant",
+    "sideEffects": ["Nausea", "Insomnia", "Drowsiness", "Sexual dysfunction", "Weight changes"],
+    "interactsWith": [
+      { "drugId": "ibuprofen", "severity": "caution", "description": "SSRIs combined with NSAIDs increase the risk of bleeding. Monitor for signs of bleeding." },
+      { "drugId": "warfarin", "severity": "caution", "description": "SSRIs may increase bleeding risk when combined with anticoagulants." },
+      { "drugId": "aspirin", "severity": "caution", "description": "Increased risk of bleeding. Use with caution." }
+    ]
+  },
+  {
+    "id": "insulin",
+    "name": "Insulin",
+    "genericName": "Insulin (various types)",
+    "category": "Antidiabetic",
+    "sideEffects": ["Low blood sugar (hypoglycemia)", "Weight gain", "Injection site reactions", "Swelling in arms or legs", "Low potassium"],
+    "interactsWith": [
+      { "drugId": "prednisone", "severity": "caution", "description": "Corticosteroids raise blood sugar and may require increased insulin doses." },
+      { "drugId": "metformin", "severity": "safe", "description": "Commonly used together for diabetes management. Synergistic blood sugar control." },
+      { "drugId": "metoprolol", "severity": "caution", "description": "Beta blockers may mask the symptoms of low blood sugar (tremor, rapid heartbeat)." }
+    ]
+  },
+  {
+    "id": "digoxin",
+    "name": "Digoxin",
+    "genericName": "Digoxin",
+    "category": "Cardiac Glycoside",
+    "sideEffects": ["Nausea or vomiting", "Vision changes (yellow-green halos)", "Irregular heartbeat", "Fatigue", "Loss of appetite"],
+    "interactsWith": [
+      { "drugId": "furosemide", "severity": "warning", "description": "Low potassium from furosemide increases digoxin toxicity risk. Monitor potassium and digoxin levels." },
+      { "drugId": "amlodipine", "severity": "caution", "description": "May increase digoxin levels. Monitor digoxin levels when starting amlodipine." },
+      { "drugId": "hydrochlorothiazide", "severity": "caution", "description": "Thiazide-induced potassium loss may increase digoxin toxicity risk." }
+    ]
+  },
+  {
+    "id": "clopidogrel",
+    "name": "Clopidogrel",
+    "genericName": "Clopidogrel Bisulfate",
+    "category": "Antiplatelet",
+    "sideEffects": ["Bleeding or bruising", "Nosebleeds", "Diarrhea", "Abdominal pain", "Rash"],
+    "interactsWith": [
+      { "drugId": "omeprazole", "severity": "caution", "description": "Omeprazole may reduce clopidogrel's effectiveness. Consider pantoprazole instead." },
+      { "drugId": "warfarin", "severity": "warning", "description": "Significantly increased bleeding risk. Combination requires careful monitoring." },
+      { "drugId": "aspirin", "severity": "caution", "description": "Commonly prescribed together after heart procedures but increases bleeding risk." }
+    ]
+  },
+  {
+    "id": "fluconazole",
+    "name": "Fluconazole",
+    "genericName": "Fluconazole",
+    "category": "Antifungal",
+    "sideEffects": ["Headache", "Nausea", "Stomach pain", "Diarrhea", "Liver enzyme elevation"],
+    "interactsWith": [
+      { "drugId": "warfarin", "severity": "warning", "description": "Significantly increases warfarin levels and bleeding risk. Monitor INR very closely." },
+      { "drugId": "atorvastatin", "severity": "warning", "description": "Greatly increases statin levels, raising risk of muscle toxicity. Avoid combination." },
+      { "drugId": "simvastatin", "severity": "warning", "description": "Greatly increases simvastatin levels and risk of rhabdomyolysis. Avoid combination." }
+    ]
+  },
+  {
+    "id": "metronidazole",
+    "name": "Metronidazole",
+    "genericName": "Metronidazole",
+    "category": "Antibiotic",
+    "sideEffects": ["Nausea", "Metallic taste", "Headache", "Loss of appetite", "Dark urine"],
+    "interactsWith": [
+      { "drugId": "warfarin", "severity": "warning", "description": "Potentiates warfarin effect significantly. Monitor INR closely and adjust warfarin dose." }
+    ]
+  },
+  {
+    "id": "amoxicillin",
+    "name": "Amoxicillin",
+    "genericName": "Amoxicillin",
+    "category": "Antibiotic (Penicillin)",
+    "sideEffects": ["Nausea", "Diarrhea", "Skin rash", "Vomiting", "Yeast infection"],
+    "interactsWith": [
+      { "drugId": "warfarin", "severity": "caution", "description": "May increase warfarin's anticoagulant effect. Monitor INR during antibiotic course." }
+    ]
+  }
+]
